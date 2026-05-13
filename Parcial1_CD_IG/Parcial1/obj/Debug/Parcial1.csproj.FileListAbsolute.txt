@@ -1,0 +1,11 @@
+C:\Users\User\source\repos\Parcial1_CD_IG\Parcial1\bin\Debug\Parcial1.exe.config
+C:\Users\User\source\repos\Parcial1_CD_IG\Parcial1\bin\Debug\Parcial1.exe
+C:\Users\User\source\repos\Parcial1_CD_IG\Parcial1\bin\Debug\Parcial1.pdb
+C:\Users\User\source\repos\Parcial1_CD_IG\Parcial1\obj\Debug\Parcial1.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\Parcial1_CD_IG\Parcial1\obj\Debug\Parcial1.Form1.resources
+C:\Users\User\source\repos\Parcial1_CD_IG\Parcial1\obj\Debug\Parcial1.Properties.Resources.resources
+C:\Users\User\source\repos\Parcial1_CD_IG\Parcial1\obj\Debug\Parcial1.ResultadoForm.resources
+C:\Users\User\source\repos\Parcial1_CD_IG\Parcial1\obj\Debug\Parcial1.csproj.GenerateResource.cache
+C:\Users\User\source\repos\Parcial1_CD_IG\Parcial1\obj\Debug\Parcial1.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Parcial1_CD_IG\Parcial1\obj\Debug\Parcial1.exe
+C:\Users\User\source\repos\Parcial1_CD_IG\Parcial1\obj\Debug\Parcial1.pdb
